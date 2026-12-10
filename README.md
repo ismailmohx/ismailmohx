@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="40%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/ismailmohx/ismailmohx/main/assets/flower.svg" alt="A flower grows from a seed, blooms, and begins again" width="100%">
+      <img src="https://raw.githubusercontent.com/ismailmohx/ismailmohx/main/assets/flower.svg" alt="A flower grows from a seed, blooms, and begins again" width="380" style="max-width:100%;">
     </td>
     <td width="60%" valign="middle">
 <pre style="font-size:12px; line-height:1.55">
