@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="560" viewBox="0 0 480 560" role="img" aria-labelledby="title desc">
+  <title id="title">A flower growing from a seed, blooming, and beginning again</title>
+  <desc id="desc">A warm amber and rose flower grows from a small seed, opens in a loop, then gently returns to a seed.</desc>
+  <defs>
+    <linearGradient id="stem" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#8fcf91"/><stop offset="1" stop-color="#d5ed9b"/></linearGradient>
+    <radialGradient id="petal"><stop stop-color="#ffe4a5"/><stop offset="1" stop-color="#f2a66f"/></radialGradient>
+    <radialGradient id="heart"><stop stop-color="#ffe681"/><stop offset="1" stop-color="#efa64e"/></radialGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <g fill="none" stroke="#a7bba0" stroke-opacity=".35" stroke-width="1">
+    <path d="M52 438H428"/><path d="M95 446H385" stroke-opacity=".16"/>
+  </g>
+  <g fill="#a7bba0" fill-opacity=".42" font-family="monospace" font-size="10" letter-spacing="3">
+    <text x="58" y="474">A SMALL THING, GIVEN TIME</text>
+    <text x="58" y="495" fill-opacity=".24">01 / ROOT  -  02 / REACH  -  03 / BLOOM</text>
+  </g>
+  <g fill="#b6a579" fill-opacity=".45">
+    <circle cx="99" cy="123" r="2"/><circle cx="376" cy="121" r="2"/><circle cx="115" cy="255" r="1.7"/><circle cx="359" cy="289" r="2"/><circle cx="152" cy="83" r="1.5"/><circle cx="326" cy="78" r="1.5"/>
+  </g>
+  <g class="seed" transform="translate(240 402)">
+    <ellipse cy="12" rx="14" ry="19" fill="#dbac70" stroke="#f0d09a" stroke-width="2"/>
+    <path d="M-4 9Q2 2 7 8" fill="none" stroke="#fff0bf" stroke-width="2" stroke-linecap="round"/>
+    <animate attributeName="opacity" dur="9s" repeatCount="indefinite" values="1;1;0;0;0;0;0;1" keyTimes="0;.08;.17;.83;.9;.94;.98;1"/>
+    <animateTransform attributeName="transform" type="translate" dur="9s" repeatCount="indefinite" values="240 402;240 402;240 395;240 395;240 402" keyTimes="0;.1;.24;.85;1"/>
+  </g>
+  <path class="stem-line" d="M240 424 C239 364 244 306 239 246 C236 211 238 190 240 175" fill="none" stroke="url(#stem)" stroke-width="8" stroke-linecap="round" stroke-dasharray="270" stroke-dashoffset="270">
+    <animate attributeName="stroke-dashoffset" dur="9s" repeatCount="indefinite" values="270;270;0;0;0;270" keyTimes="0;.12;.42;.78;.88;1"/>
+  </path>
+  <g class="leaf leaf-left" transform="translate(238 325) scale(.02)">
+    <path d="M0 20 C-12 -27 -83 -46 -111 -14 C-91 27 -38 47 0 20Z" fill="#81b985" stroke="#b7d997" stroke-width="2"/>
+    <path d="M-5 18Q-55 2 -94 -12" fill="none" stroke="#d7e8ae" stroke-width="2" opacity=".8"/>
+    <animateTransform attributeName="transform" type="scale" additive="replace" dur="9s" repeatCount="indefinite" values=".02;.02;1;1;1;.02" keyTimes="0;.21;.36;.76;.88;1"/>
+    <animate attributeName="opacity" dur="9s" repeatCount="indefinite" values="0;0;1;1;1;0" keyTimes="0;.2;.34;.76;.88;1"/>
+  </g>
+  <g class="leaf leaf-right" transform="translate(242 277) scale(.02)">
+    <path d="M0 18 C17 -25 78 -44 107 -13 C88 25 39 45 0 18Z" fill="#9bc987" stroke="#d1e6a5" stroke-width="2"/>
+    <path d="M5 17Q54 0 91 -12" fill="none" stroke="#e4edb8" stroke-width="2" opacity=".8"/>
+    <animateTransform attributeName="transform" type="scale" additive="replace" dur="9s" repeatCount="indefinite" values=".02;.02;1;1;1;.02" keyTimes="0;.28;.43;.76;.88;1"/>
+    <animate attributeName="opacity" dur="9s" repeatCount="indefinite" values="0;0;1;1;1;0" keyTimes="0;.27;.42;.76;.88;1"/>
+  </g>
+  <g class="bloom" opacity="0" filter="url(#glow)">
+    <g fill="url(#petal)" stroke="#ffe2a5" stroke-width="2">
+      <ellipse cx="240" cy="134" rx="25" ry="58" transform="rotate(0 240 181)"/>
+      <ellipse cx="240" cy="134" rx="25" ry="58" transform="rotate(45 240 181)"/>
+      <ellipse cx="240" cy="134" rx="25" ry="58" transform="rotate(90 240 181)"/>
+      <ellipse cx="240" cy="134" rx="25" ry="58" transform="rotate(135 240 181)"/>
+      <ellipse cx="240" cy="134" rx="25" ry="58" transform="rotate(180 240 181)"/>
+      <ellipse cx="240" cy="134" rx="25" ry="58" transform="rotate(225 240 181)"/>
+      <ellipse cx="240" cy="134" rx="25" ry="58" transform="rotate(270 240 181)"/>
+      <ellipse cx="240" cy="134" rx="25" ry="58" transform="rotate(315 240 181)"/>
+    </g>
+    <circle cx="240" cy="181" r="30" fill="url(#heart)" stroke="#ffe8a5" stroke-width="2"/>
+    <g fill="#a9713c" opacity=".85"><circle cx="228" cy="174" r="2"/><circle cx="241" cy="169" r="2"/><circle cx="251" cy="177" r="2"/><circle cx="232" cy="188" r="2"/><circle cx="246" cy="190" r="2"/><circle cx="257" cy="187" r="1.5"/><circle cx="239" cy="180" r="2"/></g>
+    <animate attributeName="opacity" dur="9s" repeatCount="indefinite" values="0;0;1;1;1;0;0" keyTimes="0;.35;.57;.74;.84;.92;1"/>
+    <animateTransform attributeName="transform" type="scale" additive="sum" dur="9s" repeatCount="indefinite" values=".05;.05;1.04;1;1;.05" keyTimes="0;.35;.59;.66;.84;1"/>
+  </g>
+  <g class="bud" transform="translate(240 181)">
+    <path d="M0 14C-39 -6 -30 -51 0 -54C30 -51 39 -6 0 14Z" fill="#e99169" stroke="#ffd29a" stroke-width="2"/>
+    <path d="M0 14Q-11 -5 -21 -32M0 14Q11 -5 21 -32" fill="none" stroke="#f5bd80" stroke-width="2"/>
+    <animate attributeName="opacity" dur="9s" repeatCount="indefinite" values="1;1;0;0;0;1" keyTimes="0;.34;.59;.82;.93;1"/>
+    <animateTransform attributeName="transform" type="translate" dur="9s" repeatCount="indefinite" values="240 181;240 181;240 181;240 181;240 181"/>
+  </g>
+  <g class="glints" fill="#ffe9a9" filter="url(#glow)">
+    <path d="M333 120v13m-6.5-6.5h13M139 164v9m-4.5-4.5h9M314 264v8m-4-4h8"/>
+    <animate attributeName="opacity" dur="9s" repeatCount="indefinite" values="0;0;0;1;.7;0;0" keyTimes="0;.48;.58;.66;.76;.87;1"/>
+  </g>
+  <style>
+    .bloom { transform-origin: 240px 181px; }
+    .leaf { transform-box: fill-box; transform-origin: 0 0; }
+    @media (prefers-reduced-motion: reduce) { .bloom,.seed,.leaf,.stem-line,.bud,.glints { animation: none !important; } }
+  </style>
+</svg>
