@@ -4,21 +4,22 @@
       <img src="https://raw.githubusercontent.com/ismailmohx/ismailmohx/main/assets/flower.svg" alt="A flower grows from a seed, blooms, and begins again" width="100%">
     </td>
     <td width="60%" valign="middle">
-<pre>
-ismailmohx@github ------------------------------------------------
+<pre style="font-size:12px; line-height:1.55">
+ismailmohx@github --------------------
 
-Name: ..................... Mohammed Ismail
-Nationality: .............. Indian
-Role: ..................... Founder @ valuedex.gg
-About: .................... i like to eat food
+Name: ............. Mohammed Ismail
+Nationality: ...... Indian
+Role: ..... Founder @ valuedex.gg
+About: ...... i like to eat food
 
-Languages: ................ JavaScript, Python, HTML, SQL
+Languages: .. JavaScript, Python,
+             HTML, SQL
 
--- Contact -------------------------------------------------------
-Email: .................... ismailmohx@gmail.com
-Instagram: ................ ismai0l
+-- Contact ------------------------------
+Email: ..... ismailmohx@gmail.com
+Instagram: ........ ismai0l
 
--- Quotes --------------------------------------------------------
+-- Quotes -------------------------------
 "You shouldn't aim to be the one that
 gets chosen, but instead, the one that
 chooses"
