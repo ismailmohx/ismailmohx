@@ -15,8 +15,6 @@ Email: .................... ismailmohx@gmail.com<br><br>
 "You shouldn't aim to be the one that<br>
 gets chosen, but instead, the one that<br>
 chooses"<br>
-"Every time, you have to change<br>
-yourself"<br>
 &#45; Isagi Yoichi, Blue Lock
 </code></div>
     </td>
