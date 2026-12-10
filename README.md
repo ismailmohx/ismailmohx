@@ -1,10 +1,10 @@
 <table>
   <tr>
-    <td width="40%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/ismailmohx/ismailmohx/main/assets/profile-art.gif" alt="A looping animation of the submitted artwork with gently drifting petals and glints" width="360" style="max-width:100%;">
+    <td width="35%" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/ismailmohx/ismailmohx/main/assets/profile-art.gif" alt="A looping animation of the submitted artwork with gently drifting petals and glints" width="100%" style="max-width:360px; height:auto;">
     </td>
-    <td width="60%" valign="middle">
-<pre style="font-size:12px; line-height:1.55">
+    <td width="65%" valign="middle">
+<pre style="font-size:12px; line-height:1.55; white-space:pre-wrap; overflow-wrap:anywhere">
 ismailmohx@github ----------------------------------------------
 
 Name: ..................... Mohammed Ismail
