@@ -26,16 +26,14 @@
   <path class="stem-line" d="M240 424 C239 364 244 306 239 246 C236 211 238 190 240 175" fill="none" stroke="url(#stem)" stroke-width="8" stroke-linecap="round" stroke-dasharray="270" stroke-dashoffset="270">
     <animate attributeName="stroke-dashoffset" dur="9s" repeatCount="indefinite" values="270;270;0;0;0;270" keyTimes="0;.12;.42;.78;.88;1"/>
   </path>
-  <g class="leaf leaf-left" transform="translate(238 325) scale(.02)">
+  <g class="leaf leaf-left" transform="translate(238 325)" opacity="0">
     <path d="M0 20 C-12 -27 -83 -46 -111 -14 C-91 27 -38 47 0 20Z" fill="#81b985" stroke="#b7d997" stroke-width="2"/>
     <path d="M-5 18Q-55 2 -94 -12" fill="none" stroke="#d7e8ae" stroke-width="2" opacity=".8"/>
-    <animateTransform attributeName="transform" type="scale" additive="replace" dur="9s" repeatCount="indefinite" values=".02;.02;1;1;1;.02" keyTimes="0;.21;.36;.76;.88;1"/>
     <animate attributeName="opacity" dur="9s" repeatCount="indefinite" values="0;0;1;1;1;0" keyTimes="0;.2;.34;.76;.88;1"/>
   </g>
-  <g class="leaf leaf-right" transform="translate(242 277) scale(.02)">
+  <g class="leaf leaf-right" transform="translate(242 277)" opacity="0">
     <path d="M0 18 C17 -25 78 -44 107 -13 C88 25 39 45 0 18Z" fill="#9bc987" stroke="#d1e6a5" stroke-width="2"/>
     <path d="M5 17Q54 0 91 -12" fill="none" stroke="#e4edb8" stroke-width="2" opacity=".8"/>
-    <animateTransform attributeName="transform" type="scale" additive="replace" dur="9s" repeatCount="indefinite" values=".02;.02;1;1;1;.02" keyTimes="0;.28;.43;.76;.88;1"/>
     <animate attributeName="opacity" dur="9s" repeatCount="indefinite" values="0;0;1;1;1;0" keyTimes="0;.27;.42;.76;.88;1"/>
   </g>
   <g class="bloom" opacity="0" filter="url(#glow)">
