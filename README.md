@@ -20,7 +20,7 @@ gets chosen, but instead, the one that
 chooses"
 "Every time, you have to change
 yourself"
-- Isagi Yoichi, Blue Lock
+&#45; Isagi Yoichi, Blue Lock
 </pre>
     </td>
   </tr>
