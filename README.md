@@ -4,7 +4,7 @@
       <img src="https://raw.githubusercontent.com/ismailmohx/ismailmohx/main/assets/profile-art.gif" alt="A looping animation of the submitted artwork with gently drifting petals and glints" width="100%" style="max-width:360px; height:auto;">
     </td>
     <td width="65%" valign="middle">
-<div><code>ismailmohx@github ------------------------------<wbr>--------------<br><br>
+<div><samp>ismailmohx@github ------------------------------<wbr>--------------<br><br>
 Name: ..................... Mohammed Ismail<br>
 Role: ..................... Founder @ valuedex.gg<br>
 Languages: ................ JavaScript, Python, HTML, SQL<br><br>
@@ -14,7 +14,7 @@ Email: .................... ismailmohx@gmail.com<br><br>
 "You shouldn't aim to be the one that<br>
 gets chosen, but instead, the one that<br>
 chooses"<br>
-&#45; Isagi Yoichi, Blue Lock</code></div>
+&#45; Isagi Yoichi, Blue Lock</samp></div>
     </td>
   </tr>
 </table>
